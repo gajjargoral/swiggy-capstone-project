@@ -1,4 +1,6 @@
+
 # Swiggy Restaurant Catalog Decision Pack
+Swiggy Restaurant Catalog Decision Pack – Data Analytics Capstone
 
 ## Project Overview
 This project analyses restaurant catalog data to understand cuisine performance, price tier performance, and differences in monthly restaurant orders. It supports evidence-based cuisine investment decisions.
@@ -61,3 +63,4 @@ The following cleaning rules were applied consistently:
 10. **Price tiers:** Restaurants were grouped into Budget, Mid, Premium, and Luxe tiers using the thresholds defined in the analysis code.
 
 **Median and mean calculation order:** The medians for valid ratings, prices, and monthly orders were calculated before replacing impossible values. These medians were then used to replace invalid values. After impossible ratings were corrected, the mean rating was used to fill blank ratings.
+
